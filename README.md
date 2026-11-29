@@ -52,7 +52,7 @@ For parents, grandparents, and less technical family members, they may look  leg
 
 A user can forward a suspicious message to Amanak,
 
-Amanak analyzes the message and returns:
+Amanak analyzes the message ,and returns:
 
 ```text
 🚨 غالبًا دي رسالة نصب
