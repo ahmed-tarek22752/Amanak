@@ -746,7 +746,7 @@ Amanak is intentionally designed around a simple idea:
 
 > **Cybersecurity shouldn't require technical knowledge.**
 
-A parent shouldn't need to understand:
+People shouldn't need to understand:
 
 ```text
 phishing
