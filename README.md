@@ -276,7 +276,7 @@ The system should not need to know who the user is in order to determine whether
 * Contact lists
 * Personal address books
 
-Instead, the system can retain limited anonymous metadata required for analytics and abuse prevention.
+Instead, the system can retain limited anonymous (metadata) required for analytics and abuse prevention.
 
 Example:
 
