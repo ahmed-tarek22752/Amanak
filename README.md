@@ -164,7 +164,7 @@ Do not click the link or provide credentials.
 
 # Detection Pipeline
 
-Amanak uses a layered analysis pipeline rather than relying on a single AI model.
+Amanak uses a layered analysis pipeline rather than relying on only one single AI model.
 
 ```text
                     ┌──────────────────┐
