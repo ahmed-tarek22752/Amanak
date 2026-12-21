@@ -215,7 +215,7 @@ Amanak uses a layered analysis pipeline rather than relying on only one single A
 
 ---
 
-# 🏗️ Architecture
+#  Architecture
 
 ```mermaid
 flowchart TD
@@ -471,7 +471,7 @@ The dashboard should avoid exposing individual users or message contents.
 
 ---
 
-# 🛠️ Tech Stack
+#  Tech Stack
 
 ### Backend
 
