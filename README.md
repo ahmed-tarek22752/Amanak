@@ -36,7 +36,7 @@ A message may claim:
 * 📦 Your package needs a payment
 * 💳 Your card requires verification
 * 📱 Your WhatsApp account is at risk
-* 🧾 You have an unpaid bill
+* 🧾 You have unpaid bill
 * 👨‍👩‍👧 A family member urgently needs Money
 * 🔗 You need to click a link to "confirm" something.
 
