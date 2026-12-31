@@ -809,8 +809,7 @@ Security reports should include:
 * Expected behavior
 * Actual behavior
 * Security impact
-* Suggested remediation, if available
-
+* Suggested remediation
 Do not include real victims' personal information, credentials, financial information, or private messages in a report.
 
 ---
