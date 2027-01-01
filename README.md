@@ -93,7 +93,7 @@ Rule-based analysis identifies common scam indicators including:
 * Suspicious URLs
 * Domain anomalies
 * Urgency and pressure
-* Requests for money
+* Requests for money*
 * Credential requests
 * Prize/lottery scams
 * Fake delivery messages
